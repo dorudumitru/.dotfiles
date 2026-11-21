@@ -123,7 +123,6 @@ nmap L <Action>(NextTab)
 nmap <leader>bb <Action>(Switcher)
 nmap <leader>bd <Action>(CloseContent)
 nmap <leader>bo <Action>(CloseAllEditorsButActive)
-nmap <leader>bi <Action>(CloseAllUnpinnedEditors)
 nmap <leader>bD <Action>(CloseAllEditors)
 nmap <leader>bp <Action>(PinActiveEditorTab)
 nmap <leader>bP <Action>(CloseAllUnpinnedEditors)
@@ -187,17 +186,17 @@ vnoremap gy ygv :Commentary<CR>
 " CODE ACTIONS AND REFACTORING
 " ============================================================================
 
-nmap <leader>ca <Action>(ShowIntentionActions)
-nmap <leader>cr <Action>(RenameElement)
-nmap <leader>ct <Action>(Refactorings.QuickListPopupAction)
+map <leader>ca <Action>(ShowIntentionActions)
+map <leader>cr <Action>(RenameElement)
+map <leader>ct <Action>(Refactorings.QuickListPopupAction)
 
 nmap <leader>cc <Action>(ChangeSignature)
-nmap <leader>cv <Action>(IntroduceVariable)
+map <leader>cv <Action>(IntroduceVariable)
 nmap <leader>ci <Action>(Inline)
-nmap <leader>cf <Action>(ReformatCode)
-nmap <leader>cm <Action>(ExtractMethod)
-nmap <leader>cC <Action>(IntroduceConstant)
-nmap <leader>cp <Action>(IntroduceParameter)
+map <leader>cf <Action>(ReformatCode)
+map <leader>cm <Action>(ExtractMethod)
+map <leader>cC <Action>(IntroduceConstant)
+map <leader>cp <Action>(IntroduceParameter)
 nmap <leader>co <Action>(OptimizeImports)
 nmap <leader>cO <Action>(IntroduceParameterObject)
 nmap <leader>ce <Action>(EncapsulateFields)
@@ -209,7 +208,7 @@ nmap <leader>cG <Action>(Generate)
 " ============================================================================
 
 nmap <leader>ie <Action>(ShowErrorDescription)
-nmap <leader>it <Action>(ExpressionTypeInfo)
+map <leader>it <Action>(ExpressionTypeInfo)
 nmap <leader>ip <Action>(ParameterInfo)
 nmap <leader>ij <Action>(QuickJavaDoc)
 nmap <leader>if <Action>(FileStructurePopup)
@@ -237,7 +236,6 @@ nmap <leader>sa <Action>(GotoAction)
 nmap <leader>ss <Action>(GotoSymbol)
 nmap <leader>st <Action>(TextSearchAction)
 nmap <leader>su <Action>(FindUsages)
-nmap <leader>sS <Action>(GotoSymbol)
 
 " ============================================================================
 " RUN AND TEST
@@ -269,8 +267,7 @@ nmap <leader>dC <Action>(RunToCursor)
 nmap <leader>di <Action>(StepInto)
 nmap <leader>do <Action>(StepOver)
 nmap <leader>dO <Action>(StepOut)
-nmap <leader>dr <Action>(EvaluateExpression)
-nmap <leader>dR <Action>(EvaluateExpression)
+map <leader>dr <Action>(EvaluateExpression)
 nmap <leader>dt <Action>(ActivateDebugToolWindow)
 
 " ============================================================================
@@ -341,7 +338,6 @@ let g:WhichKeyDesc_buffers = "<leader>b Buffers"
 let g:WhichKeyDesc_buffer_switch = "<leader>bb Switch Buffer"
 let g:WhichKeyDesc_buffer_close = "<leader>bd Close Buffer"
 let g:WhichKeyDesc_buffer_close_others = "<leader>bo Close Other Buffers"
-let g:WhichKeyDesc_buffer_close_unpinned = "<leader>bi Close Unpinned Editors"
 let g:WhichKeyDesc_buffer_close_all = "<leader>bD Close All Editors"
 let g:WhichKeyDesc_buffer_pin = "<leader>bp Pin Buffer"
 let g:WhichKeyDesc_buffer_close_all_unpinned = "<leader>bP Close Unpinned Buffers"
@@ -392,7 +388,6 @@ let g:WhichKeyDesc_debug_into = "<leader>di Step Into"
 let g:WhichKeyDesc_debug_over = "<leader>do Step Over"
 let g:WhichKeyDesc_debug_out = "<leader>dO Step Out"
 let g:WhichKeyDesc_debug_resume = "<leader>dr Evaluate Expression"
-let g:WhichKeyDesc_debug_evaluate = "<leader>dR Evaluate Expression"
 let g:WhichKeyDesc_debug_tool = "<leader>dt Debug Tool Window"
 
 " Git
