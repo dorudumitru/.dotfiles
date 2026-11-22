@@ -299,9 +299,10 @@ run/no-lint: build
 .PHONY: watch
 watch: lint
 	@echo "Watching for file changes..."
-	@${GO} run github.com/cosmtrek/air@latest \
+	@${GO} run github.com/air-verse/air@latest \
 		--build.cmd "make build" \
-		--build.bin "$(DEV_BINARY_PATH) ${ARGS}" \
+		--build.entrypoint "$(DEV_BINARY_PATH)" \
+		--build.args_bin "$(shell echo ${ARGS} | tr ' ' ',')" \
 		--build.delay "100" \
 		--build.exclude_dir "dist" \
 		--build.include_ext "go, tpl, tmpl, html, css, scss, js, ts, sql, jpeg, jpg, gif, png, bmp, svg, webp, ico" \
