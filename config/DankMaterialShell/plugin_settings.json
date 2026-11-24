@@ -2,7 +2,7 @@
   "zmkBattery": {
     "enabled": true,
     "keyboardName": "TOTEM",
-    "batteryLabels": "{\"central\":\"C\",\"peripheral:0\":\"P\"}",
+    "batteryLabels": "{\"central\":\"C\",\"peripheral:0\":\"P\",\"bluetooth:d6:18:73:4a:47:1f:central\":\"C\",\"bluetooth:d6:18:73:4a:47:1f:peripheral:0\":\"P\"}",
     "hiddenBatteryIds": [
       "bluetooth:ef:39:a9:68:7e:98:central"
     ]
