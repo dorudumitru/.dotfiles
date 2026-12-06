@@ -94,9 +94,11 @@ symbol = " "
 
 [c]
 symbol = " "
+style = "sapphire"
 
 [cpp]
 symbol = " "
+style = "sapphire"
 disabled = false
 
 [cmake]

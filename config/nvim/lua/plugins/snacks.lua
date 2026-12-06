@@ -25,8 +25,6 @@ return {
             ".git",
             ".project",
             "Makefile",
-            "pom.xml",
-            "gradle.build",
             "Cargo.toml",
             "go.mod",
           },

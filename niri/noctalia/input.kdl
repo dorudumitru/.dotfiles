@@ -1,0 +1,13 @@
+
+input {
+    focus-follows-mouse max-scroll-amount="0%"
+    mouse {
+        accel-speed 0.0
+    }
+    touchpad {
+        tap
+        accel-speed 0.0
+        natural-scroll
+        dwt
+    }
+}

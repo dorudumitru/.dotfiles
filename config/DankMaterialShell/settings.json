@@ -51,7 +51,7 @@
       "cursorHideTimeout": 0
     }
   },
-  "fontFamily": "Inter",
+  "fontFamily": "Inter Medium",
   "monoFontFamily": "Lilex Medium",
   "textRenderQuality": 3,
   "batteryChargeLimit": 90,
