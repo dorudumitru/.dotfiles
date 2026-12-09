@@ -331,6 +331,7 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
@@ -451,7 +452,7 @@
         "transparency": 0,
         "weight": 0,
         "twoTone": true,
-        "showDate": false,
+        "showDate": true,
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
@@ -485,7 +486,7 @@
           "all"
         ],
         "syncPositionAcrossScreens": true,
-        "style": "expressive",
+        "style": "pill",
         "profileVisibility": "always",
         "passwordVisibility": "always"
       }
@@ -543,7 +544,7 @@
         "transparency": 0,
         "weight": 0,
         "twoTone": true,
-        "showDate": false,
+        "showDate": true,
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
@@ -577,7 +578,7 @@
           "all"
         ],
         "syncPositionAcrossScreens": true,
-        "style": "expressive",
+        "style": "pill",
         "profileVisibility": "always",
         "passwordVisibility": "always"
       }
@@ -639,5 +640,6 @@
   "hyprlandGroupbarDisableWhenOnly": false,
   "matugenTemplateZenBrowser": false,
   "niriLayoutGapsOverride": -1,
-  "focusFollowsMouse": 1
+  "focusFollowsMouse": 1,
+  "interfaceStyle": "expressive"
 }

@@ -220,8 +220,15 @@ window-rule {
     match app-id="Alacritty"
     match app-id="zen"
     match app-id="com.mitchellh.ghostty"
+    draw-border-with-background false
+}
+window-rule {
     match app-id="kitty"
     draw-border-with-background false
+    background-effect {
+        blur true
+        xray false
+    }
 }
 window-rule {
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
@@ -250,25 +257,25 @@ workspace "whatsapp"
 workspace "ide"
 
 // Include dms files
-// include optional=true "dms/colors.kdl"
-// include optional=true "dms/layout.kdl"
-// include optional=true "dms/alttab.kdl"
-// include optional=true "dms/binds.kdl"
-// include optional=true "dms/outputs.kdl"
-// include optional=true "dms/cursor.kdl"
-// include optional=true "dms/input.kdl"
-// include optional=true "dms/layout-override.kdl"
-// include "dms/windowrules.kdl"
+include optional=true "dms/colors.kdl"
+include optional=true "dms/layout.kdl"
+include optional=true "dms/alttab.kdl"
+include optional=true "dms/binds.kdl"
+include optional=true "dms/outputs.kdl"
+include optional=true "dms/cursor.kdl"
+include optional=true "dms/input.kdl"
+include optional=true "dms/layout-override.kdl"
+include "dms/windowrules.kdl"
 
 // Include noctalia files
-include optional=true "noctalia.kdl"
-include optional=true "noctalia/layout.kdl"
-include optional=true "noctalia/alttab.kdl"
-include optional=true "noctalia/binds.kdl"
-include optional=true "noctalia/outputs.kdl"
-include optional=true "noctalia/cursor.kdl"
-include optional=true "noctalia/input.kdl"
-include optional=true "noctalia/layout-override.kdl"
-include optional=true "noctalia/windowrules.kdl"
-include optional=true "noctalia/backdrop.kdl"
-include optional=true "noctalia/blur.kdl"
+// include optional=true "noctalia/layout.kdl"
+// include optional=true "noctalia/alttab.kdl"
+// include optional=true "noctalia/binds.kdl"
+// include optional=true "noctalia/outputs.kdl"
+// include optional=true "noctalia/cursor.kdl"
+// include optional=true "noctalia/input.kdl"
+// include optional=true "noctalia/layout-override.kdl"
+// include optional=true "noctalia/windowrules.kdl"
+// include optional=true "noctalia/backdrop.kdl"
+// include optional=true "noctalia/blur.kdl"
+// include "noctalia.kdl"
