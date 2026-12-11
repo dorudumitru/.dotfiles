@@ -51,8 +51,8 @@
       "cursorHideTimeout": 0
     }
   },
-  "fontFamily": "Inter Medium",
-  "monoFontFamily": "Lilex Medium",
+  "fontFamily": "Inter",
+  "monoFontFamily": "JetBrainsMono Nerd Font",
   "textRenderQuality": 3,
   "batteryChargeLimit": 90,
   "batteryNotifyChargeLimit": true,
@@ -79,7 +79,9 @@
           "id": "launcherButton",
           "enabled": true,
           "launcherLogoMode": "os",
-          "launcherLogoSizeOffset": 2
+          "launcherLogoSizeOffset": 0,
+          "overflowMode": "section",
+          "background": false
         },
         {
           "id": "workspaceSwitcher",
@@ -147,12 +149,12 @@
         }
       ],
       "spacing": 4,
-      "innerPadding": 4,
-      "barInsetPadding": 4,
+      "innerPadding": 2,
+      "barInsetPadding": -1,
       "barLengthPadding": 0,
       "bottomGap": 0,
       "attachToScreenEdge": false,
-      "transparency": 0.8,
+      "transparency": 0.75,
       "widgetTransparency": 0.9,
       "squareCorners": false,
       "noBackground": false,
@@ -437,7 +439,7 @@
   "m3ElevationEnabled": true,
   "widgetBackgroundColor": "sth",
   "blurredWallpaperLayer": false,
-  "blurStrength": 0,
+  "blurStrength": 50,
   "lockScreenWidgetInstances": [
     {
       "id": "lock_clock",
@@ -641,5 +643,7 @@
   "matugenTemplateZenBrowser": false,
   "niriLayoutGapsOverride": -1,
   "focusFollowsMouse": 1,
-  "interfaceStyle": "expressive"
+  "interfaceStyle": "expressive",
+  "fontWeight": 500,
+  "barInsetPaddingSyncAll": false
 }

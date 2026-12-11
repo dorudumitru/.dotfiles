@@ -22,6 +22,11 @@ window-rule {
     draw-border-with-background false
 }
 
+blur {
+    passes 3
+    offset 3.6
+}
+
 layer-rule {
     background-effect {
         xray false
