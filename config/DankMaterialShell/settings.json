@@ -16,7 +16,7 @@
       }
     }
   },
-  "popupTransparency": 0.9,
+  "popupTransparency": 0.5,
   "floatingWindowTransparency": 0.9,
   "floatingWindowForegroundTransparency": 0.9,
   "niriLayoutRadiusOverride": 8,
@@ -28,7 +28,7 @@
   "clockFormat": "24h",
   "enableRippleEffects": false,
   "blurEnabled": true,
-  "foregroundLayerTransparency": 0.9,
+  "foregroundLayerTransparency": 0.5,
   "blurWallpaperOnOverview": true,
   "appIdSubstitutions": [],
   "clockDateFormat": "ddd MMM d",
@@ -154,8 +154,8 @@
       "barLengthPadding": 0,
       "bottomGap": 0,
       "attachToScreenEdge": false,
-      "transparency": 0.75,
-      "widgetTransparency": 0.9,
+      "transparency": 0.5,
+      "widgetTransparency": 1,
       "squareCorners": false,
       "noBackground": false,
       "maximizeWidgetIcons": false,
@@ -297,7 +297,9 @@
       "island": false,
       "followInterfaceStyle": false,
       "widgetFollowInterfaceStyle": false,
-      "dot": true
+      "dot": true,
+      "islandCompactThickness": 38,
+      "islandSatelliteGap": 12
     }
   ],
   "builtInPluginSettings": {
@@ -337,8 +339,8 @@
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
-      "spacing": 4,
-      "itemSpacing": 4,
+      "spacing": 8,
+      "itemSpacing": 8,
       "margin": 0,
       "bottomGap": 0,
       "transparency": 1,
@@ -401,8 +403,8 @@
     "hyprland"
   ],
   "radiusMode": "scale",
-  "terminalOpacity": 90,
-  "blurLayerOutlineOpacity": 0.12,
+  "terminalOpacity": 80,
+  "blurLayerOutlineOpacity": 0.08,
   "floatingWindowTitleBars": true,
   "focusRingEnabled": true,
   "scrollbarsEnabled": true,
@@ -439,7 +441,7 @@
   "m3ElevationEnabled": true,
   "widgetBackgroundColor": "sth",
   "blurredWallpaperLayer": false,
-  "blurStrength": 50,
+  "blurStrength": 60,
   "lockScreenWidgetInstances": [
     {
       "id": "lock_clock",
@@ -645,5 +647,18 @@
   "focusFollowsMouse": 1,
   "interfaceStyle": "expressive",
   "fontWeight": 500,
-  "barInsetPaddingSyncAll": false
+  "barInsetPaddingSyncAll": false,
+  "density": "comfortable",
+  "widgetColorMode": "default",
+  "weatherProviders": [
+    {
+      "id": "openmeteo",
+      "enabled": true
+    },
+    {
+      "id": "metno",
+      "enabled": true
+    }
+  ],
+  "notificationCompactMode": false
 }
